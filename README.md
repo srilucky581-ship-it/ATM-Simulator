@@ -24,4 +24,4 @@ ATM Simulator is a simple Java console-based application. It allows users to che
 4. Run the program.
 
 ## Author
-Your Name
+T.Sri Lakshmi
